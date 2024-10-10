@@ -2,6 +2,8 @@
 """Module that starts a Flask web application"""
 from flask import Flask
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 
